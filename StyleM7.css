@@ -1,0 +1,141 @@
+*{
+    /* margin: 0;
+    padding: 0; */
+    color:#363636;
+    font-size: 23px;
+}
+
+body {
+   background: linear-gradient(180deg, #f3f3f3 0%, #86c9ff 50%, #38a6ff 100%);
+}
+
+html {
+    font-family: monospace
+}
+
+h1  {
+    font-size: 360%;
+    color: #38a6ff;
+    margin-bottom: -10px;
+    margin-top: -10px;
+    text-align: center;
+    font-style: bold;
+}
+
+h2 {
+    margin-left: 10px;
+    font-size: 30px;
+}
+
+p {
+    margin-left: 10px;
+}
+
+p.type2 {
+    /*I HATE I HATE HOW IN THE EVER LIVING DOES IT NOT UNDERSTAND FONT-SIZE: 30PX */
+}
+
+
+.top {
+    box-shadow:
+    0 5px 2px rgb(156, 224, 255),
+    0 10px 6px rgba(156, 224, 255, 0.829),
+    0 15px 20px rgba(156, 224, 255, 0.664);
+}
+
+img {
+ border-style: solid;
+    border-width: 5px;
+    color:azure
+}
+
+hr {
+    border-style: solid;
+    border-width: 2px;
+    color:azure
+}
+
+h1.type2 {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    text-shadow: 
+    0 5px 2px rgb(156, 224, 255),
+    0 10px 6px rgba(156, 224, 255, 0.829),
+    0 15px 20px rgba(156, 224, 255, 0.664);
+   
+
+}
+
+
+
+.Show p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+img .Show {
+    padding: 3rem;
+    margin-top: -60px;
+    margin-bottom: -60px;
+}
+
+a .Show {
+    color: rgb(54, 54, 54);
+    font-size: 150%;
+    font-style: monospace;
+    text-align: center;
+}
+
+a:visited .Show {
+    color: rgb(54, 54, 54);
+    text-decoration: bold;
+    transition:  #1d1d1d 0.3s ease;
+}
+
+button {
+    background: rgb(110, 178, 255);
+    transition: background 1s ease;
+    border: 65px;
+    padding: 10px 20px;
+    border-style: solid;
+    border-width: 5px;
+    color:azure
+}
+
+button:hover {
+    background: azure;
+}
+
+
+fieldset {
+    display: grid;
+    place-items: center;
+    background: linear-gradient(180eg, #f3f3f3 0%, #86c9ff 50%, #38a6ff 100%);
+}
+
+figure  {
+    font-size: 200%;
+    
+}
+
+figcaption {
+    font-size: 125%;
+    
+}
+
+
+legend {
+    font-size: 250%;
+    text-align: center;
+}
+
+legend::selection   {
+    background-color: #fffa81;
+}
+
+a {
+    color: rgb(54, 54, 54);
+    font-size: 150%;
+}

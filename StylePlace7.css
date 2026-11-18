@@ -1,0 +1,90 @@
+html {
+    font-family: monospace
+}
+
+body {
+    background: linear-gradient(180deg, #f3f3f3 0%, #86c9ff 50%, #38a6ff 100%);
+}
+
+hr {
+    border-style: solid;
+    border-width: 2px;
+    color:azure
+}
+
+p {
+    font-size: 30px;
+    margin-left: 10px;
+}
+
+.the {
+    transition: background 1s ease;
+    color:rgb(110, 178, 255);
+}
+
+.the button:hover {
+    color: azure;
+}
+
+.doesnotwork p {
+    font-size: 30px;
+}
+
+h1  {
+    font-size: 125px;
+    color: #363636;
+    margin-bottom: -5px;
+    margin-top: 10px;
+    text-align: center;
+    text-shadow: 
+    0 5px 2px rgb(156, 224, 255),
+    0 10px 6px rgba(156, 224, 255, 0.829),
+    0 15px 20px rgba(156, 224, 255, 0.664);
+}
+
+h2 {
+    font-size: 35px;
+    margin-left: 10px;
+    margin-bottom: -20px;
+    margin-top: 10px;
+}
+
+li {
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.gal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gal fieldset {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border: none;
+}
+
+.gal img {
+    display: block;
+    margin: 10px;
+}
+
+img {
+    margin-left:20px;
+    margin-top:20px;
+    margin-bottom:20px;
+    border-style: solid;
+    border-width: 5px;
+    color:azure;
+}
+
+legend {
+    font-size: 40px;
+    display: grid;
+    text-align: center;
+}
