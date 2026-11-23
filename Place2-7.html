@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" 
     href="stylePlace7.css">
+    <script src="Java7.js" defer></script>
     <title>Oulanka National Park</title>
 </head>
 
@@ -59,9 +60,9 @@
 <hr>
 
 
-<section id="#Gallery">
-<button><a>Show Gallery</a></button>
-<div class="gal"> 
+<section id="Gallery">
+<button type="button" onclick="toggleGallery(this)" aria-expanded="false" aria-controls="oulanka-gallery">Show Gallery</button>
+<div class="gal" id="oulanka-gallery" hidden>
     <fieldset>
         <legend><strong>Oulanka National Park Gallery</strong></legend>
         <img src="https://european-wilderness.network/wp-content/uploads/2017/11/Oulanka-National-Park-2.jpg" width="550" height="400">
