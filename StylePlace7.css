@@ -26,6 +26,20 @@ p {
     color: azure;
 }
 
+button {
+    background: rgb(110, 178, 255);
+    transition: background 1s ease;
+    border: 65px;
+    padding: 10px 20px;
+    border-style: solid;
+    border-width: 5px;
+    color: rgb(54, 54, 54);
+    display: block;
+    margin-inline: auto;
+    font-size: 30px;
+}
+
+
 .doesnotwork p {
     font-size: 30px;
 }
@@ -60,6 +74,10 @@ li {
     align-items: center;
 }
 
+.gal[hidden] {
+    display: none;
+}
+
 .gal fieldset {
     display: flex;
     justify-content: center;
@@ -87,4 +105,35 @@ legend {
     font-size: 40px;
     display: grid;
     text-align: center;
+}
+
+body.dark-mode {
+    background: linear-gradient(180deg, #202a35 0%, #172b3b 50%, #102235 100%);
+}
+
+body.dark-mode * {
+    color: #e6edf3;
+}
+
+body.dark-mode h1 {
+    color: #8bcaff;
+}
+
+body.dark-mode button {
+    background: #24577f;
+    border-color: #8bcaff;
+}
+
+body.dark-mode button:hover {
+    background: #3376a8;
+}
+
+body.dark-mode fieldset {
+    background: #172b3b;
+    border-color: #526a7c;
+}
+
+body.dark-mode img,
+body.dark-mode hr {
+    border-color: #8bcaff;
 }
