@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" 
     href="stylePlace7.css">
+    <script src="Java7.js" defer></script>
     <title>Syöte National Park</title>
 </head>
 
@@ -59,9 +60,9 @@
 <hr>
 
 
-<section id="#Gallery">
-<button><a>Show Gallery</a></button>
-<div class="gal"> 
+<section id="Gallery">
+<button type="button" onclick="toggleGallery(this)" aria-expanded="false" aria-controls="syote-gallery">Show Gallery</button>
+<div class="gal" id="syote-gallery" hidden>
     <fieldset>
         <legend><strong>Syöte National Park</strong></legend>
         <img src="https://peakvisor.com/photo/Syote-National-Park-Finland.jpg" width="700" height="400">
