@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" 
     href="stylePlace7.css">
+    <script src="Java7.js" defer></script>
     <title>Oulu</title>
 </head>
 
@@ -59,9 +60,9 @@
 <hr>
 
 
-<section id="#Gallery">
-<button><a>Show Gallery</a></button>
-<div class="gal"> 
+<section id="Gallery">
+<button type="button" onclick="toggleGallery(this)" aria-expanded="false" aria-controls="oulu-gallery">Show Gallery</button>
+<div class="gal" id="oulu-gallery" hidden>
     <fieldset>
         <legend><strong>Oulu Gallery</strong></legend>
         <img src="https://i.pinimg.com/originals/8b/46/c3/8b46c3f4467dab0206901e320ce22a8d.jpg" width="510" height="400">
