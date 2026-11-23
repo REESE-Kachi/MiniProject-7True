@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" 
     href="stylePlace7.css">
+    <script src="Java7.js" defer></script>
     <title>Hailuoto Island</title>
 </head>
 
@@ -59,9 +60,9 @@
 <hr>
 
 
-<section id="#Gallery">
-<button><a>Show Gallery</a></button>
-<div class="gal"> 
+<section id="Gallery">
+<button type="button" onclick="toggleGallery(this)" aria-expanded="false" aria-controls="hailuoto-gallery">Show Gallery</button>
+<div class="gal" id="hailuoto-gallery" hidden>
     <fieldset>
         <legend><strong>Hailuoto Island Gallery</strong></legend>
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIdliuklDtJnsEoiPT56Dm_rVtze_modHWZXTBsFq6O97t0L7OpxAec-k&s=10" width="550" height="400">
